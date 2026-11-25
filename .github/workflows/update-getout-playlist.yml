@@ -1,0 +1,42 @@
+name: Update GETOUT IPTV playlist
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-getout-playlist
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Extract and sanitize latest public release APK
+        run: python3 scripts/update_getout_playlist.py
+
+      - name: Commit changed playlist
+        run: |
+          if git diff --quiet -- getout.m3u; then
+            echo "getout.m3u is unchanged."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add getout.m3u
+          git commit -m "chore: update GETOUT IPTV playlist"
+          git push
