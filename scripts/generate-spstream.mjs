@@ -1,99 +1,127 @@
 #!/usr/bin/env node
-const fs = require("node:fs");
-const API = "https://sport-stream-resolver-v2.viet-ng228.workers.dev";
-const CATALOG = API + "/sport.json";
-const OUTPUT = "spstream.m3u";
-const CONCURRENCY = 12;
-const TIMEOUT_MS = 20000;
+import { writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+
+export const API_URL =
+  process.env.SPSTREAM_API_URL ||
+  "https://streamfree.top/api/v1/streams?category=soccer";
+const OUTPUT = process.env.SPSTREAM_OUTPUT || "spstream.m3u";
+const TIMEOUT_MS = 20_000;
+const EMBED_HOSTS = new Set(["strmfree.st", "strmfree.pk", "streamfree.top"]);
 
 function clean(value) {
-  return String(value || "").replace(/[\\r\\n]/g, " ").replace(/"/g, "'").trim();
+  return String(value ?? "")
+    .replace(/[\r\n]+/g, " ")
+    .replace(/"/g, "'")
+    .trim();
 }
 
-function streamUrl(url, headers) {
-  const pairs = Object.entries(headers || {})
-    .filter(function(entry) { return String(entry[1] || "").trim(); })
-    .map(function(entry) { return encodeURIComponent(entry[0]) + "=" + encodeURIComponent(String(entry[1])); });
-  return pairs.length ? url + "|" + pairs.join("&") : url;
-}
+function officialSoccerEmbed(stream) {
+  const raw = stream?.iframe || stream?.embed_url;
+  if (!raw) return null;
 
-async function getJson(url) {
-  const controller = new AbortController();
-  const timer = setTimeout(function() { controller.abort(); }, TIMEOUT_MS);
   try {
-    const response = await fetch(url, {
-      headers: { Accept: "application/json", "Cache-Control": "no-cache", "User-Agent": "freetvco-spstream-action/1.0" },
+    const url = new URL(raw);
+    if (
+      url.protocol !== "https:" ||
+      !EMBED_HOSTS.has(url.hostname.toLowerCase()) ||
+      !url.pathname.startsWith("/embed/soccer/")
+    ) {
+      return null;
+    }
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
+export function filterSoccerStreams(streams) {
+  if (!Array.isArray(streams)) {
+    throw new TypeError("The API response must contain a streams array");
+  }
+
+  const soccerRecords = streams.filter(
+    (stream) =>
+      stream &&
+      String(stream.category || "").trim().toLowerCase() === "soccer",
+  );
+  const selected = soccerRecords
+    .map((stream) => {
+      const embedUrl = officialSoccerEmbed(stream);
+      if (!embedUrl) return null;
+      return {
+        name: clean(stream.name || stream.title || stream.stream_key || "Soccer"),
+        league: clean(stream.league || ""),
+        id: clean(stream.stream_key || ""),
+        timestamp: Number(stream.match_timestamp) || 0,
+        embedUrl,
+      };
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.timestamp - b.timestamp);
+
+  if (soccerRecords.length > 0 && selected.length === 0) {
+    throw new Error("No supported official soccer embed URLs were returned");
+  }
+  return selected;
+}
+
+export function buildM3u(streams) {
+  const selected = filterSoccerStreams(streams);
+  const lines = ["#EXTM3U"];
+
+  for (const stream of selected) {
+    const title = clean(
+      [stream.name, stream.league].filter(Boolean).join(" — "),
+    ).replace(/,/g, " —");
+    const attributes = [`group-title="Bóng đá"`];
+    if (stream.id) attributes.unshift(`tvg-id="${stream.id}"`);
+    attributes.push(`tvg-name="${stream.name}"`);
+    lines.push(`#EXTINF:-1 ${attributes.join(" ")},${title}`);
+    lines.push(stream.embedUrl);
+  }
+
+  return `${lines.join("\n")}\n`;
+}
+
+async function fetchSoccerFeed() {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+
+  try {
+    const response = await fetch(API_URL, {
+      headers: { Accept: "application/json" },
       signal: controller.signal,
     });
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    return await response.json();
+    if (!response.ok) {
+      throw new Error(`StreamFree API returned HTTP ${response.status}`);
+    }
+
+    const payload = await response.json();
+    if (!payload || !Array.isArray(payload.streams)) {
+      throw new Error("StreamFree API response did not include a streams array");
+    }
+    return payload.streams;
   } finally {
     clearTimeout(timer);
   }
 }
 
-async function resolveMatch(match) {
-  try {
-    return { match: match, payload: await getJson(match.resolver) };
-  } catch (error) {
-    console.warn("Skip " + match.id + ": " + error.message);
-    return { match: match, payload: null };
-  }
+async function main() {
+  const streams = await fetchSoccerFeed();
+  const selected = filterSoccerStreams(streams);
+  const playlist = buildM3u(streams);
+
+  writeFileSync(OUTPUT, playlist, "utf8");
+  console.log(`Wrote ${selected.length} soccer embed entries to ${OUTPUT}`);
 }
 
-async function mapConcurrent(items, workerCount, worker) {
-  const result = [];
-  let next = 0;
-  async function workerLoop() {
-    while (true) {
-      const index = next++;
-      if (index >= items.length) return;
-      result[index] = await worker(items[index]);
-    }
-  }
-  await Promise.all(Array.from({ length: Math.min(workerCount, items.length) }, workerLoop));
-  return result;
+const invokedPath = process.argv[1]
+  ? pathToFileURL(process.argv[1]).href
+  : null;
+if (invokedPath === import.meta.url) {
+  main().catch((error) => {
+    console.error(`Failed to update ${OUTPUT}: ${error.message}`);
+    process.exitCode = 1;
+  });
 }
-
-const catalog = await getJson(CATALOG);
-const providers = Object.fromEntries((catalog.providers || []).map(function(item) { return [item.id, item.name || item.id]; }));
-const sports = Object.fromEntries((catalog.sports || []).map(function(item) { return [item.id, item.name || item.id]; }));
-const matches = (catalog.matches || [])
-  .filter(function(match) { return match && match.resolver; })
-  .sort(function(a, b) { return Number(Boolean(b.live || b.is_live)) - Number(Boolean(a.live || a.is_live)) || (a.kickoff || 0) - (b.kickoff || 0); });
-
-const resolved = await mapConcurrent(matches, CONCURRENCY, resolveMatch);
-const lines = ["#EXTM3U"];
-let sourceCount = 0;
-for (const item of resolved) {
-  const match = item.match;
-  const payload = item.payload;
-  if (!payload || !payload.ok) continue;
-  const matchName = match.name || match.title || match.id || "SPORT STREAM";
-  const provider = providers[match.provider] || match.provider_name || match.provider || "SPORT";
-  const group = sports[match.sport] || "SPORT STREAM";
-  const logo = match.home_logo || match.logo || "";
-  for (let index = 0; index < (payload.sources || []).length; index += 1) {
-    const source = payload.sources[index];
-    const url = String(source.url || "").trim();
-    if (!url) continue;
-    const title = clean(matchName + " • " + (source.name || provider + " #" + (index + 1)));
-    const attributes = [
-      "tvg-id=\"" + clean(match.id) + "\"",
-      "tvg-name=\"" + clean(matchName) + "\"",
-      "group-title=\"" + clean(group) + "\"",
-    ];
-    if (logo) attributes.push("tvg-logo=\"" + clean(logo) + "\"");
-    lines.push("#EXTINF:-1 " + attributes.join(" ") + "," + title);
-    const headers = source.headers || {};
-    if (headers.Referer) lines.push("#EXTVLCOPT:http-referrer=" + headers.Referer);
-    if (headers.Origin) lines.push("#EXTVLCOPT:http-origin=" + headers.Origin);
-    if (headers["User-Agent"]) lines.push("#EXTVLCOPT:http-user-agent=" + headers["User-Agent"]);
-    lines.push(streamUrl(url, headers));
-    sourceCount += 1;
-  }
-}
-
-if (!sourceCount) throw new Error("No playable sources were returned; keeping the previous playlist");
-fs.writeFileSync(OUTPUT, lines.join("\\n") + "\\n", "utf8");
-console.log("Wrote " + sourceCount + " streams from " + matches.length + " catalog matches to " + OUTPUT);
