@@ -1,33 +1,55 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="fc-cologne-vs-holstein-kiel" group-title="Bóng đá" tvg-name="FC Cologne vs Holstein Kiel",FC Cologne vs Holstein Kiel — DFB-Pokal
-https://strmfree.st/embed/soccer/fc-cologne-vs-holstein-kiel1080p
-#EXTINF:-1 tvg-id="dynamo-dresden-vs-vfb-stuttgart" group-title="Bóng đá" tvg-name="Dynamo Dresden vs VfB Stuttgart",Dynamo Dresden vs VfB Stuttgart — DFB-Pokal
-https://strmfree.st/embed/soccer/dynamo-dresden-vs-vfb-stuttgart1080p
-#EXTINF:-1 tvg-id="levante-vs-antequera-cf" group-title="Bóng đá" tvg-name="Levante vs Antequera CF",Levante vs Antequera CF — Copa del Rey
-https://strmfree.st/embed/soccer/levante-vs-antequera-cf1080p
-#EXTINF:-1 tvg-id="racing-santander-vs-reus-fc-reddis" group-title="Bóng đá" tvg-name="Racing Santander vs Reus FC Reddis",Racing Santander vs Reus FC Reddis — Copa del Rey
-https://strmfree.st/embed/soccer/racing-santander-vs-reus-fc-reddis1080p
-#EXTINF:-1 tvg-id="girona-vs-huesca" group-title="Bóng đá" tvg-name="Girona vs Huesca",Girona vs Huesca — Copa del Rey
-https://strmfree.st/embed/soccer/girona-vs-huesca1080p
-#EXTINF:-1 tvg-id="las-palmas-vs-albacete" group-title="Bóng đá" tvg-name="Las Palmas vs Albacete",Las Palmas vs Albacete — Copa del Rey
-https://strmfree.st/embed/soccer/las-palmas-vs-albacete1080p
-#EXTINF:-1 tvg-id="fc-andorra-vs-ponferradina" group-title="Bóng đá" tvg-name="FC Andorra vs Ponferradina",FC Andorra vs Ponferradina — Copa del Rey
-https://strmfree.st/embed/soccer/fc-andorra-vs-ponferradina1080p
-#EXTINF:-1 tvg-id="hertha-berlin-vs-bayern-munich" group-title="Bóng đá" tvg-name="Hertha Berlin vs Bayern Munich",Hertha Berlin vs Bayern Munich — DFB-Pokal
-https://strmfree.st/embed/soccer/hertha-berlin-vs-bayern-munich1080p
-#EXTINF:-1 tvg-id="sv-darmstadt-98-vs-borussia-mönchengladbach" group-title="Bóng đá" tvg-name="SV Darmstadt 98 vs Borussia Mönchengladbach",SV Darmstadt 98 vs Borussia Mönchengladbach — DFB-Pokal
-https://strmfree.st/embed/soccer/sv-darmstadt-98-vs-borussia-m%C3%B6nchengladbach1080p
-#EXTINF:-1 tvg-id="ipswich-town-vs-coventry-city" group-title="Bóng đá" tvg-name="Ipswich Town vs Coventry City",Ipswich Town vs Coventry City — Premier League
-https://strmfree.st/embed/soccer/ipswich-town-vs-coventry-city1080p
-#EXTINF:-1 tvg-id="genoa-vs-internazionale" group-title="Bóng đá" tvg-name="Genoa vs Internazionale",Genoa vs Internazionale — Coppa Italia
-https://strmfree.st/embed/soccer/genoa-vs-internazionale1080p
-#EXTINF:-1 tvg-id="real-betis-vs-cd-extremadura" group-title="Bóng đá" tvg-name="Real Betis vs CD Extremadura",Real Betis vs CD Extremadura — Copa del Rey
-https://strmfree.st/embed/soccer/real-betis-vs-cd-extremadura1080p
-#EXTINF:-1 tvg-id="rayo-vallecano-vs-ce-europa" group-title="Bóng đá" tvg-name="Rayo Vallecano vs CE Europa",Rayo Vallecano vs CE Europa — Copa del Rey
-https://strmfree.st/embed/soccer/rayo-vallecano-vs-ce-europa1080p
-#EXTINF:-1 tvg-id="elche-vs-fc-cartagena" group-title="Bóng đá" tvg-name="Elche vs FC Cartagena",Elche vs FC Cartagena — Copa del Rey
-https://strmfree.st/embed/soccer/elche-vs-fc-cartagena1080p
-#EXTINF:-1 tvg-id="alavés-vs-gimnástica-torrelavega" group-title="Bóng đá" tvg-name="Alavés vs Gimnástica Torrelavega",Alavés vs Gimnástica Torrelavega — Copa del Rey
-https://strmfree.st/embed/soccer/alav%C3%A9s-vs-gimn%C3%A1stica-torrelavega1080p
-#EXTINF:-1 tvg-id="athletic-club-vs-numancia" group-title="Bóng đá" tvg-name="Athletic Club vs Numancia",Athletic Club vs Numancia — Copa del Rey
-https://strmfree.st/embed/soccer/athletic-club-vs-numancia1080p
+#EXTINF:-1 tvg-id="rb-leipzig-vs-bayer-leverkusen" group-title="Bóng đá" tvg-name="RB Leipzig vs Bayer Leverkusen",RB Leipzig vs Bayer Leverkusen — DFB-Pokal
+https://strmfree.st/embed/soccer/rb-leipzig-vs-bayer-leverkusen1080p
+#EXTINF:-1 tvg-id="sc-freiburg-vs-kaiserslautern" group-title="Bóng đá" tvg-name="SC Freiburg vs Kaiserslautern",SC Freiburg vs Kaiserslautern — DFB-Pokal
+https://strmfree.st/embed/soccer/sc-freiburg-vs-kaiserslautern1080p
+#EXTINF:-1 tvg-id="cádiz-vs-ceuta" group-title="Bóng đá" tvg-name="Cádiz vs Ceuta",Cádiz vs Ceuta — Copa del Rey
+https://strmfree.st/embed/soccer/c%C3%A1diz-vs-ceuta1080p
+#EXTINF:-1 tvg-id="real-madrid-vs-real-sociedad" group-title="Bóng đá" tvg-name="Real Madrid vs Real Sociedad",Real Madrid vs Real Sociedad — La Liga
+https://strmfree.st/embed/soccer/real-madrid-vs-real-sociedad1080p
+#EXTINF:-1 tvg-id="deportivo-vs-portugalete" group-title="Bóng đá" tvg-name="Deportivo vs Portugalete",Deportivo vs Portugalete — Copa del Rey
+https://strmfree.st/embed/soccer/deportivo-vs-portugalete1080p
+#EXTINF:-1 tvg-id="eibar-vs-sant-andreu" group-title="Bóng đá" tvg-name="Eibar vs Sant Andreu",Eibar vs Sant Andreu — Copa del Rey
+https://strmfree.st/embed/soccer/eibar-vs-sant-andreu1080p
+#EXTINF:-1 tvg-id="granada-vs-almería" group-title="Bóng đá" tvg-name="Granada vs Almería",Granada vs Almería — Copa del Rey
+https://strmfree.st/embed/soccer/granada-vs-almer%C3%ADa1080p
+#EXTINF:-1 tvg-id="sporting-gijón-vs-cd-sabadell" group-title="Bóng đá" tvg-name="Sporting Gijón vs CD Sabadell",Sporting Gijón vs CD Sabadell — Copa del Rey
+https://strmfree.st/embed/soccer/sporting-gij%C3%B3n-vs-cd-sabadell1080p
+#EXTINF:-1 tvg-id="castellón-vs-cultural-leonesa" group-title="Bóng đá" tvg-name="Castellón vs Cultural Leonesa",Castellón vs Cultural Leonesa — Copa del Rey
+https://strmfree.st/embed/soccer/castell%C3%B3n-vs-cultural-leonesa1080p
+#EXTINF:-1 tvg-id="tenerife-vs-eldense" group-title="Bóng đá" tvg-name="Tenerife vs Eldense",Tenerife vs Eldense — Copa del Rey
+https://strmfree.st/embed/soccer/tenerife-vs-eldense1080p
+#EXTINF:-1 tvg-id="leganés-vs-mirandés" group-title="Bóng đá" tvg-name="Leganés vs Mirandés",Leganés vs Mirandés — Copa del Rey
+https://strmfree.st/embed/soccer/legan%C3%A9s-vs-mirand%C3%A9s1080p
+#EXTINF:-1 tvg-id="real-valladolid-vs-zamora-cf" group-title="Bóng đá" tvg-name="Real Valladolid vs Zamora CF",Real Valladolid vs Zamora CF — Copa del Rey
+https://strmfree.st/embed/soccer/real-valladolid-vs-zamora-cf1080p
+#EXTINF:-1 tvg-id="crystal-palace-vs-chelsea" group-title="Bóng đá" tvg-name="Crystal Palace vs Chelsea",Crystal Palace vs Chelsea — Premier League
+https://strmfree.st/embed/soccer/crystal-palace-vs-chelsea1080p
+#EXTINF:-1 tvg-id="nottingham-forest-vs-hull-city" group-title="Bóng đá" tvg-name="Nottingham Forest vs Hull City",Nottingham Forest vs Hull City — Premier League
+https://strmfree.st/embed/soccer/nottingham-forest-vs-hull-city1080p
+#EXTINF:-1 tvg-id="sunderland-vs-liverpool" group-title="Bóng đá" tvg-name="Sunderland vs Liverpool",Sunderland vs Liverpool — Premier League
+https://strmfree.st/embed/soccer/sunderland-vs-liverpool1080p
+#EXTINF:-1 tvg-id="leeds-united-vs-manchester-city" group-title="Bóng đá" tvg-name="Leeds United vs Manchester City",Leeds United vs Manchester City — Premier League
+https://strmfree.st/embed/soccer/leeds-united-vs-manchester-city1080p
+#EXTINF:-1 tvg-id="borussia-dortmund-vs-eintracht-frankfurt" group-title="Bóng đá" tvg-name="Borussia Dortmund vs Eintracht Frankfurt",Borussia Dortmund vs Eintracht Frankfurt — DFB-Pokal
+https://strmfree.st/embed/soccer/borussia-dortmund-vs-eintracht-frankfurt1080p
+#EXTINF:-1 tvg-id="fc-augsburg-vs-vfl-bochum" group-title="Bóng đá" tvg-name="FC Augsburg vs VfL Bochum",FC Augsburg vs VfL Bochum — DFB-Pokal
+https://strmfree.st/embed/soccer/fc-augsburg-vs-vfl-bochum1080p
+#EXTINF:-1 tvg-id="cremonese-vs-como" group-title="Bóng đá" tvg-name="Cremonese vs Como",Cremonese vs Como — Coppa Italia
+https://strmfree.st/embed/soccer/cremonese-vs-como1080p
+#EXTINF:-1 tvg-id="celta-vigo-vs-arosa" group-title="Bóng đá" tvg-name="Celta Vigo vs Arosa",Celta Vigo vs Arosa — Copa del Rey
+https://strmfree.st/embed/soccer/celta-vigo-vs-arosa1080p
+#EXTINF:-1 tvg-id="mallorca-vs-rayo-majadahonda" group-title="Bóng đá" tvg-name="Mallorca vs Rayo Majadahonda",Mallorca vs Rayo Majadahonda — Copa del Rey
+https://strmfree.st/embed/soccer/mallorca-vs-rayo-majadahonda1080p
+#EXTINF:-1 tvg-id="villarreal-vs-sestao" group-title="Bóng đá" tvg-name="Villarreal vs Sestao",Villarreal vs Sestao — Copa del Rey
+https://strmfree.st/embed/soccer/villarreal-vs-sestao1080p
+#EXTINF:-1 tvg-id="brighton-hove-albion-vs-afc-bournemouth" group-title="Bóng đá" tvg-name="Brighton & Hove Albion vs AFC Bournemouth",Brighton & Hove Albion vs AFC Bournemouth — Premier League
+https://strmfree.st/embed/soccer/brighton-hove-albion-vs-afc-bournemouth1080p
+#EXTINF:-1 tvg-id="everton-vs-aston-villa" group-title="Bóng đá" tvg-name="Everton vs Aston Villa",Everton vs Aston Villa — Premier League
+https://strmfree.st/embed/soccer/everton-vs-aston-villa1080p
+#EXTINF:-1 tvg-id="arsenal-vs-brentford" group-title="Bóng đá" tvg-name="Arsenal vs Brentford",Arsenal vs Brentford — Premier League
+https://strmfree.st/embed/soccer/arsenal-vs-brentford1080p
+#EXTINF:-1 tvg-id="manchester-united-vs-newcastle-united" group-title="Bóng đá" tvg-name="Manchester United vs Newcastle United",Manchester United vs Newcastle United — Premier League
+https://strmfree.st/embed/soccer/manchester-united-vs-newcastle-united1080p
+#EXTINF:-1 tvg-id="atlético-madrid-vs-barcelona" group-title="Bóng đá" tvg-name="Atlético Madrid vs Barcelona",Atlético Madrid vs Barcelona — La Liga
+https://strmfree.st/embed/soccer/atl%C3%A9tico-madrid-vs-barcelona1080p
