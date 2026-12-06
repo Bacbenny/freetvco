@@ -1,38 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="torino-vs-genoa" group-title="Bóng đá" tvg-name="Torino vs Genoa",Torino vs Genoa — Serie A
-https://strmfree.st/embed/soccer/torino-vs-genoa1080p
-#EXTINF:-1 tvg-id="preston-north-end-vs-burnley" group-title="Bóng đá" tvg-name="Preston North End vs Burnley",Preston North End vs Burnley — EFL Championship
-https://strmfree.st/embed/soccer/preston-north-end-vs-burnley1080p
-#EXTINF:-1 tvg-id="blackpool-vs-salisbury-fc" group-title="Bóng đá" tvg-name="Blackpool vs Salisbury FC",Blackpool vs Salisbury FC — FA Cup
-https://strmfree.st/embed/soccer/blackpool-vs-salisbury-fc1080p
-#EXTINF:-1 tvg-id="elche-vs-osasuna" group-title="Bóng đá" tvg-name="Elche vs Osasuna",Elche vs Osasuna — La Liga
-https://strmfree.st/embed/soccer/elche-vs-osasuna1080p
-#EXTINF:-1 tvg-id="fulham-vs-everton" group-title="Bóng đá" tvg-name="Fulham vs Everton",Fulham vs Everton — Premier League
-https://strmfree.st/embed/soccer/fulham-vs-everton1080p
-#EXTINF:-1 tvg-id="sunderland-vs-newcastle-united" group-title="Bóng đá" tvg-name="Sunderland vs Newcastle United",Sunderland vs Newcastle United — Premier League
-https://strmfree.st/embed/soccer/sunderland-vs-newcastle-united1080p
-#EXTINF:-1 tvg-id="atalanta-vs-lazio" group-title="Bóng đá" tvg-name="Atalanta vs Lazio",Atalanta vs Lazio — Serie A
-https://strmfree.st/embed/soccer/atalanta-vs-lazio1080p
-#EXTINF:-1 tvg-id="lyon-vs-troyes" group-title="Bóng đá" tvg-name="Lyon vs Troyes",Lyon vs Troyes — Ligue 1
-https://strmfree.st/embed/soccer/lyon-vs-troyes1080p
-#EXTINF:-1 tvg-id="luton-town-vs-afc-fylde" group-title="Bóng đá" tvg-name="Luton Town vs AFC Fylde",Luton Town vs AFC Fylde — FA Cup
-https://strmfree.st/embed/soccer/luton-town-vs-afc-fylde1080p
-#EXTINF:-1 tvg-id="borussia-dortmund-vs-schalke-04" group-title="Bóng đá" tvg-name="Borussia Dortmund vs Schalke 04",Borussia Dortmund vs Schalke 04 — Bundesliga
-https://strmfree.st/embed/soccer/borussia-dortmund-vs-schalke-041080p
-#EXTINF:-1 tvg-id="plymouth-argyle-vs-crewe-alexandra" group-title="Bóng đá" tvg-name="Plymouth Argyle vs Crewe Alexandra",Plymouth Argyle vs Crewe Alexandra — FA Cup
-https://strmfree.st/embed/soccer/plymouth-argyle-vs-crewe-alexandra1080p
-#EXTINF:-1 tvg-id="real-madrid-vs-athletic-club" group-title="Bóng đá" tvg-name="Real Madrid vs Athletic Club",Real Madrid vs Athletic Club — La Liga
-https://strmfree.st/embed/soccer/real-madrid-vs-athletic-club1080p
-#EXTINF:-1 tvg-id="brest-vs-stade-rennais" group-title="Bóng đá" tvg-name="Brest vs Stade Rennais",Brest vs Stade Rennais — Ligue 1
-https://strmfree.st/embed/soccer/brest-vs-stade-rennais1080p
-#EXTINF:-1 tvg-id="arsenal-vs-tottenham-hotspur" group-title="Bóng đá" tvg-name="Arsenal vs Tottenham Hotspur",Arsenal vs Tottenham Hotspur — Premier League
-https://strmfree.st/embed/soccer/arsenal-vs-tottenham-hotspur1080p
-#EXTINF:-1 tvg-id="vfb-stuttgart-vs-sv-elversberg" group-title="Bóng đá" tvg-name="VfB Stuttgart vs SV Elversberg",VfB Stuttgart vs SV Elversberg — Bundesliga
-https://strmfree.st/embed/soccer/vfb-stuttgart-vs-sv-elversberg1080p
-#EXTINF:-1 tvg-id="udinese-vs-juventus" group-title="Bóng đá" tvg-name="Udinese vs Juventus",Udinese vs Juventus — Serie A
-https://strmfree.st/embed/soccer/udinese-vs-juventus1080p
-#EXTINF:-1 tvg-id="fc-cincinnati-vs-charlotte-fc" group-title="Bóng đá" tvg-name="FC Cincinnati vs Charlotte FC",FC Cincinnati vs Charlotte FC — MLS
-https://strmfree.st/embed/soccer/fc-cincinnati-vs-charlotte-fc1080p
 #EXTINF:-1 tvg-id="barnet-vs-plymouth-parkway" group-title="Bóng đá" tvg-name="Barnet vs Plymouth Parkway",Barnet vs Plymouth Parkway — FA Cup
 https://strmfree.st/embed/soccer/barnet-vs-plymouth-parkway1080p
 #EXTINF:-1 tvg-id="valencia-vs-getafe" group-title="Bóng đá" tvg-name="Valencia vs Getafe",Valencia vs Getafe — La Liga
@@ -45,3 +11,5 @@ https://strmfree.st/embed/soccer/nice-vs-marseille1080p
 https://strmfree.st/embed/soccer/real-betis-vs-atl%C3%A9tico-madrid1080p
 #EXTINF:-1 tvg-id="st-louis-city-sc-vs-fc-dallas" group-title="Bóng đá" tvg-name="St. Louis CITY SC vs FC Dallas",St. Louis CITY SC vs FC Dallas — MLS
 https://strmfree.st/embed/soccer/st-louis-city-sc-vs-fc-dallas1080p
+#EXTINF:-1 tvg-id="san-jose-earthquakes-vs-vancouver-whitecaps" group-title="Bóng đá" tvg-name="San Jose Earthquakes vs Vancouver Whitecaps",San Jose Earthquakes vs Vancouver Whitecaps — MLS
+https://strmfree.st/embed/soccer/san-jose-earthquakes-vs-vancouver-whitecaps1080p
