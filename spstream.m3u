@@ -1,3 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="san-jose-earthquakes-vs-vancouver-whitecaps" group-title="Bóng đá" tvg-name="San Jose Earthquakes vs Vancouver Whitecaps",San Jose Earthquakes vs Vancouver Whitecaps — MLS
-https://strmfree.st/embed/soccer/san-jose-earthquakes-vs-vancouver-whitecaps1080p
+#EXTINF:-1 tvg-id="sassuolo-vs-venezia" group-title="Bóng đá" tvg-name="Sassuolo vs Venezia",Sassuolo vs Venezia — Serie A
+https://strmfree.st/embed/soccer/sassuolo-vs-venezia1080p
+#EXTINF:-1 tvg-id="notts-county-vs-guiseley" group-title="Bóng đá" tvg-name="Notts County vs Guiseley",Notts County vs Guiseley — FA Cup
+https://strmfree.st/embed/soccer/notts-county-vs-guiseley1080p
+#EXTINF:-1 tvg-id="cagliari-vs-fiorentina" group-title="Bóng đá" tvg-name="Cagliari vs Fiorentina",Cagliari vs Fiorentina — Serie A
+https://strmfree.st/embed/soccer/cagliari-vs-fiorentina1080p
+#EXTINF:-1 tvg-id="málaga-vs-sevilla" group-title="Bóng đá" tvg-name="Málaga vs Sevilla",Málaga vs Sevilla — La Liga
+https://strmfree.st/embed/soccer/m%C3%A1laga-vs-sevilla1080p
