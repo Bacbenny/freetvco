@@ -1,23 +1,73 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="bristol-city-vs-derby-county" group-title="Bóng đá" tvg-name="Bristol City vs Derby County",Bristol City vs Derby County — EFL Championship
-https://strmfree.st/embed/soccer/bristol-city-vs-derby-county1080p
-#EXTINF:-1 tvg-id="stoke-city-vs-lincoln-city" group-title="Bóng đá" tvg-name="Stoke City vs Lincoln City",Stoke City vs Lincoln City — EFL Championship
-https://strmfree.st/embed/soccer/stoke-city-vs-lincoln-city1080p
-#EXTINF:-1 tvg-id="portsmouth-vs-preston-north-end" group-title="Bóng đá" tvg-name="Portsmouth vs Preston North End",Portsmouth vs Preston North End — EFL Championship
-https://strmfree.st/embed/soccer/portsmouth-vs-preston-north-end1080p
-#EXTINF:-1 tvg-id="real-madrid-vs-arsenal" group-title="Bóng đá" tvg-name="Real Madrid vs Arsenal",Real Madrid vs Arsenal — Champions League
-https://strmfree.st/embed/soccer/real-madrid-vs-arsenal1080p
-#EXTINF:-1 tvg-id="internazionale-vs-borussia-dortmund" group-title="Bóng đá" tvg-name="Internazionale vs Borussia Dortmund",Internazionale vs Borussia Dortmund — Champions League
-https://strmfree.st/embed/soccer/internazionale-vs-borussia-dortmund1080p
-#EXTINF:-1 tvg-id="fenerbahce-vs-lask-linz" group-title="Bóng đá" tvg-name="Fenerbahce vs LASK Linz",Fenerbahce vs LASK Linz — Champions League
-https://strmfree.st/embed/soccer/fenerbahce-vs-lask-linz1080p
-#EXTINF:-1 tvg-id="bodoglimt-vs-lens" group-title="Bóng đá" tvg-name="Bodo/Glimt vs Lens",Bodo/Glimt vs Lens — Champions League
-https://strmfree.st/embed/soccer/bodoglimt-vs-lens1080p
-#EXTINF:-1 tvg-id="fc-porto-vs-liverpool" group-title="Bóng đá" tvg-name="FC Porto vs Liverpool",FC Porto vs Liverpool — Champions League
-https://strmfree.st/embed/soccer/fc-porto-vs-liverpool1080p
-#EXTINF:-1 tvg-id="atlético-madrid-vs-psv-eindhoven" group-title="Bóng đá" tvg-name="Atlético Madrid vs PSV Eindhoven",Atlético Madrid vs PSV Eindhoven — Champions League
-https://strmfree.st/embed/soccer/atl%C3%A9tico-madrid-vs-psv-eindhoven1080p
-#EXTINF:-1 tvg-id="lille-vs-vfb-stuttgart" group-title="Bóng đá" tvg-name="Lille vs VfB Stuttgart",Lille vs VfB Stuttgart — Champions League
-https://strmfree.st/embed/soccer/lille-vs-vfb-stuttgart1080p
-#EXTINF:-1 tvg-id="burnley-vs-southampton" group-title="Bóng đá" tvg-name="Burnley vs Southampton",Burnley vs Southampton — EFL Championship
-https://strmfree.st/embed/soccer/burnley-vs-southampton1080p
+#EXTINF:-1 tvg-id="universitatea-craiova-vs-kairat-almaty" group-title="Bóng đá" tvg-name="Universitatea Craiova vs Kairat Almaty",Universitatea Craiova vs Kairat Almaty — UEFA Conference League
+https://strmfree.st/embed/soccer/universitatea-craiova-vs-kairat-almaty1080p
+#EXTINF:-1 tvg-id="tsg-hoffenheim-vs-anderlecht" group-title="Bóng đá" tvg-name="TSG Hoffenheim vs Anderlecht",TSG Hoffenheim vs Anderlecht — Europa League
+https://strmfree.st/embed/soccer/tsg-hoffenheim-vs-anderlecht1080p
+#EXTINF:-1 tvg-id="nec-nijmegen-vs-ararat-armenia" group-title="Bóng đá" tvg-name="NEC Nijmegen vs Ararat-Armenia",NEC Nijmegen vs Ararat-Armenia — Europa League
+https://strmfree.st/embed/soccer/nec-nijmegen-vs-ararat-armenia1080p
+#EXTINF:-1 tvg-id="sk-sturm-graz-vs-az-alkmaar" group-title="Bóng đá" tvg-name="SK Sturm Graz vs AZ Alkmaar",SK Sturm Graz vs AZ Alkmaar — Europa League
+https://strmfree.st/embed/soccer/sk-sturm-graz-vs-az-alkmaar1080p
+#EXTINF:-1 tvg-id="juventus-vs-hapoel-beer" group-title="Bóng đá" tvg-name="Juventus vs Hapoel Be'er",Juventus vs Hapoel Be'er — Europa League
+https://strmfree.st/embed/soccer/juventus-vs-hapoel-beer1080p
+#EXTINF:-1 tvg-id="crystal-palace-vs-jagiellonia-bialystok" group-title="Bóng đá" tvg-name="Crystal Palace vs Jagiellonia Bialystok",Crystal Palace vs Jagiellonia Bialystok — Europa League
+https://strmfree.st/embed/soccer/crystal-palace-vs-jagiellonia-bialystok1080p
+#EXTINF:-1 tvg-id="celta-vigo-vs-marseille" group-title="Bóng đá" tvg-name="Celta Vigo vs Marseille",Celta Vigo vs Marseille — Europa League
+https://strmfree.st/embed/soccer/celta-vigo-vs-marseille1080p
+#EXTINF:-1 tvg-id="olympiacos-vs-nk-celje" group-title="Bóng đá" tvg-name="Olympiacos vs NK Celje",Olympiacos vs NK Celje — Europa League
+https://strmfree.st/embed/soccer/olympiacos-vs-nk-celje1080p
+#EXTINF:-1 tvg-id="celtic-vs-omonia-nicosia" group-title="Bóng đá" tvg-name="Celtic vs Omonia Nicosia",Celtic vs Omonia Nicosia — Europa League
+https://strmfree.st/embed/soccer/celtic-vs-omonia-nicosia1080p
+#EXTINF:-1 tvg-id="dinamo-zagreb-vs-stade-rennais" group-title="Bóng đá" tvg-name="Dinamo Zagreb vs Stade Rennais",Dinamo Zagreb vs Stade Rennais — Europa League
+https://strmfree.st/embed/soccer/dinamo-zagreb-vs-stade-rennais1080p
+#EXTINF:-1 tvg-id="fc-lugano-vs-fc-københavn" group-title="Bóng đá" tvg-name="FC Lugano vs F.C. København",FC Lugano vs F.C. København — UEFA Conference League
+https://strmfree.st/embed/soccer/fc-lugano-vs-fc-k%C3%B8benhavn1080p
+#EXTINF:-1 tvg-id="inter-descaldes-vs-getafe" group-title="Bóng đá" tvg-name="Inter D'Escaldes vs Getafe",Inter D'Escaldes vs Getafe — UEFA Conference League
+https://strmfree.st/embed/soccer/inter-descaldes-vs-getafe1080p
+#EXTINF:-1 tvg-id="red-star-belgrade-vs-iberia-1999" group-title="Bóng đá" tvg-name="Red Star Belgrade vs Iberia 1999",Red Star Belgrade vs Iberia 1999 — UEFA Conference League
+https://strmfree.st/embed/soccer/red-star-belgrade-vs-iberia-19991080p
+#EXTINF:-1 tvg-id="cska-sofia-vs-kups-kuopio" group-title="Bóng đá" tvg-name="CSKA Sofia vs KuPS Kuopio",CSKA Sofia vs KuPS Kuopio — UEFA Conference League
+https://strmfree.st/embed/soccer/cska-sofia-vs-kups-kuopio1080p
+#EXTINF:-1 tvg-id="fc-midtjylland-vs-lincoln-red-imps" group-title="Bóng đá" tvg-name="FC Midtjylland vs Lincoln Red Imps",FC Midtjylland vs Lincoln Red Imps — UEFA Conference League
+https://strmfree.st/embed/soccer/fc-midtjylland-vs-lincoln-red-imps1080p
+#EXTINF:-1 tvg-id="atalanta-vs-riga-fc" group-title="Bóng đá" tvg-name="Atalanta vs Riga FC",Atalanta vs Riga FC — UEFA Conference League
+https://strmfree.st/embed/soccer/atalanta-vs-riga-fc1080p
+#EXTINF:-1 tvg-id="panathinaikos-vs-sc-freiburg" group-title="Bóng đá" tvg-name="Panathinaikos vs SC Freiburg",Panathinaikos vs SC Freiburg — UEFA Conference League
+https://strmfree.st/embed/soccer/panathinaikos-vs-sc-freiburg1080p
+#EXTINF:-1 tvg-id="braga-vs-sk-brann" group-title="Bóng đá" tvg-name="Braga vs SK Brann",Braga vs SK Brann — UEFA Conference League
+https://strmfree.st/embed/soccer/braga-vs-sk-brann1080p
+#EXTINF:-1 tvg-id="jablonec-vs-trabzonspor" group-title="Bóng đá" tvg-name="Jablonec vs Trabzonspor",Jablonec vs Trabzonspor — UEFA Conference League
+https://strmfree.st/embed/soccer/jablonec-vs-trabzonspor1080p
+#EXTINF:-1 tvg-id="sunderland-vs-ac-milan" group-title="Bóng đá" tvg-name="Sunderland vs AC Milan",Sunderland vs AC Milan — Europa League
+https://strmfree.st/embed/soccer/sunderland-vs-ac-milan1080p
+#EXTINF:-1 tvg-id="viktoria-plzen-vs-afc-bournemouth" group-title="Bóng đá" tvg-name="Viktoria Plzen vs AFC Bournemouth",Viktoria Plzen vs AFC Bournemouth — Europa League
+https://strmfree.st/embed/soccer/viktoria-plzen-vs-afc-bournemouth1080p
+#EXTINF:-1 tvg-id="besiktas-vs-bayer-leverkusen" group-title="Bóng đá" tvg-name="Besiktas vs Bayer Leverkusen",Besiktas vs Bayer Leverkusen — Europa League
+https://strmfree.st/embed/soccer/besiktas-vs-bayer-leverkusen1080p
+#EXTINF:-1 tvg-id="ofi-crete-vs-benfica" group-title="Bóng đá" tvg-name="OFI Crete vs Benfica",OFI Crete vs Benfica — Europa League
+https://strmfree.st/embed/soccer/ofi-crete-vs-benfica1080p
+#EXTINF:-1 tvg-id="ferencvaros-vs-lech-poznan" group-title="Bóng đá" tvg-name="Ferencvaros vs Lech Poznan",Ferencvaros vs Lech Poznan — Europa League
+https://strmfree.st/embed/soccer/ferencvaros-vs-lech-poznan1080p
+#EXTINF:-1 tvg-id="lillestrom-vs-levski-sofia" group-title="Bóng đá" tvg-name="Lillestrom vs Levski Sofia",Lillestrom vs Levski Sofia — Europa League
+https://strmfree.st/embed/soccer/lillestrom-vs-levski-sofia1080p
+#EXTINF:-1 tvg-id="union-st-gilloise-vs-lyon" group-title="Bóng đá" tvg-name="Union St.-Gilloise vs Lyon",Union St.-Gilloise vs Lyon — Europa League
+https://strmfree.st/embed/soccer/union-st-gilloise-vs-lyon1080p
+#EXTINF:-1 tvg-id="sparta-prague-vs-rb-salzburg" group-title="Bóng đá" tvg-name="Sparta Prague vs RB Salzburg",Sparta Prague vs RB Salzburg — Europa League
+https://strmfree.st/embed/soccer/sparta-prague-vs-rb-salzburg1080p
+#EXTINF:-1 tvg-id="torreense-vs-real-sociedad" group-title="Bóng đá" tvg-name="Torreense vs Real Sociedad",Torreense vs Real Sociedad — Europa League
+https://strmfree.st/embed/soccer/torreense-vs-real-sociedad1080p
+#EXTINF:-1 tvg-id="fc-twente-vs-agf" group-title="Bóng đá" tvg-name="FC Twente vs AGF",FC Twente vs AGF — UEFA Conference League
+https://strmfree.st/embed/soccer/fc-twente-vs-agf1080p
+#EXTINF:-1 tvg-id="as-monaco-vs-brighton-hove-albion" group-title="Bóng đá" tvg-name="AS Monaco vs Brighton & Hove Albion",AS Monaco vs Brighton & Hove Albion — UEFA Conference League
+https://strmfree.st/embed/soccer/as-monaco-vs-brighton-hove-albion1080p
+#EXTINF:-1 tvg-id="kauno-zalgiris-vs-egnatia" group-title="Bóng đá" tvg-name="Kauno Zalgiris vs Egnatia",Kauno Zalgiris vs Egnatia — UEFA Conference League
+https://strmfree.st/embed/soccer/kauno-zalgiris-vs-egnatia1080p
+#EXTINF:-1 tvg-id="kaa-gent-vs-fc-thun" group-title="Bóng đá" tvg-name="KAA Gent vs FC Thun",KAA Gent vs FC Thun — UEFA Conference League
+https://strmfree.st/embed/soccer/kaa-gent-vs-fc-thun1080p
+#EXTINF:-1 tvg-id="fc-nordsjælland-vs-hajduk-split" group-title="Bóng đá" tvg-name="FC Nordsjælland vs Hajduk Split",FC Nordsjælland vs Hajduk Split — UEFA Conference League
+https://strmfree.st/embed/soccer/fc-nordsj%C3%A6lland-vs-hajduk-split1080p
+#EXTINF:-1 tvg-id="borac-banja-luka-vs-heart-of-midlothian" group-title="Bóng đá" tvg-name="Borac Banja Luka vs Heart of Midlothian",Borac Banja Luka vs Heart of Midlothian — UEFA Conference League
+https://strmfree.st/embed/soccer/borac-banja-luka-vs-heart-of-midlothian1080p
+#EXTINF:-1 tvg-id="pafos-vs-mjällby-aif" group-title="Bóng đá" tvg-name="Pafos vs Mjällby AIF",Pafos vs Mjällby AIF — UEFA Conference League
+https://strmfree.st/embed/soccer/pafos-vs-mj%C3%A4llby-aif1080p
+#EXTINF:-1 tvg-id="ajax-amsterdam-vs-sint-truidense" group-title="Bóng đá" tvg-name="Ajax Amsterdam vs Sint-Truidense",Ajax Amsterdam vs Sint-Truidense — UEFA Conference League
+https://strmfree.st/embed/soccer/ajax-amsterdam-vs-sint-truidense1080p
