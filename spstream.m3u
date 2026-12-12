@@ -1,11 +1,63 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="schalke-04-vs-hamburg-sv" group-title="Bóng đá" tvg-name="Schalke 04 vs Hamburg SV",Schalke 04 vs Hamburg SV — Bundesliga
-https://strmfree.st/embed/soccer/schalke-04-vs-hamburg-sv1080p
-#EXTINF:-1 tvg-id="frosinone-vs-udinese" group-title="Bóng đá" tvg-name="Frosinone vs Udinese",Frosinone vs Udinese — Serie A
-https://strmfree.st/embed/soccer/frosinone-vs-udinese1080p
-#EXTINF:-1 tvg-id="toulouse-vs-aj-auxerre" group-title="Bóng đá" tvg-name="Toulouse vs AJ Auxerre",Toulouse vs AJ Auxerre — Ligue 1
-https://strmfree.st/embed/soccer/toulouse-vs-aj-auxerre1080p
-#EXTINF:-1 tvg-id="sevilla-vs-elche" group-title="Bóng đá" tvg-name="Sevilla vs Elche",Sevilla vs Elche — La Liga
-https://strmfree.st/embed/soccer/sevilla-vs-elche1080p
-#EXTINF:-1 tvg-id="wrexham-vs-bolton-wanderers" group-title="Bóng đá" tvg-name="Wrexham vs Bolton Wanderers",Wrexham vs Bolton Wanderers — EFL Championship
-https://strmfree.st/embed/soccer/wrexham-vs-bolton-wanderers1080p
+#EXTINF:-1 tvg-id="middlesbrough-vs-preston-north-end" group-title="Bóng đá" tvg-name="Middlesbrough vs Preston North End",Middlesbrough vs Preston North End — EFL Championship
+https://strmfree.st/embed/soccer/middlesbrough-vs-preston-north-end1080p
+#EXTINF:-1 tvg-id="watford-vs-queens-park-rangers" group-title="Bóng đá" tvg-name="Watford vs Queens Park Rangers",Watford vs Queens Park Rangers — EFL Championship
+https://strmfree.st/embed/soccer/watford-vs-queens-park-rangers1080p
+#EXTINF:-1 tvg-id="west-bromwich-albion-vs-stoke-city" group-title="Bóng đá" tvg-name="West Bromwich Albion vs Stoke City",West Bromwich Albion vs Stoke City — EFL Championship
+https://strmfree.st/embed/soccer/west-bromwich-albion-vs-stoke-city1080p
+#EXTINF:-1 tvg-id="alavés-vs-levante" group-title="Bóng đá" tvg-name="Alavés vs Levante",Alavés vs Levante — La Liga
+https://strmfree.st/embed/soccer/alav%C3%A9s-vs-levante1080p
+#EXTINF:-1 tvg-id="venezia-vs-cagliari" group-title="Bóng đá" tvg-name="Venezia vs Cagliari",Venezia vs Cagliari — Serie A
+https://strmfree.st/embed/soccer/venezia-vs-cagliari1080p
+#EXTINF:-1 tvg-id="fc-augsburg-vs-borussia-dortmund" group-title="Bóng đá" tvg-name="FC Augsburg vs Borussia Dortmund",FC Augsburg vs Borussia Dortmund — Bundesliga
+https://strmfree.st/embed/soccer/fc-augsburg-vs-borussia-dortmund1080p
+#EXTINF:-1 tvg-id="rb-leipzig-vs-fc-cologne" group-title="Bóng đá" tvg-name="RB Leipzig vs FC Cologne",RB Leipzig vs FC Cologne — Bundesliga
+https://strmfree.st/embed/soccer/rb-leipzig-vs-fc-cologne1080p
+#EXTINF:-1 tvg-id="sv-elversberg-vs-sc-paderborn-07" group-title="Bóng đá" tvg-name="SV Elversberg vs SC Paderborn 07",SV Elversberg vs SC Paderborn 07 — Bundesliga
+https://strmfree.st/embed/soccer/sv-elversberg-vs-sc-paderborn-071080p
+#EXTINF:-1 tvg-id="1-fc-union-berlin-vs-vfb-stuttgart" group-title="Bóng đá" tvg-name="1. FC Union Berlin vs VfB Stuttgart",1. FC Union Berlin vs VfB Stuttgart — Bundesliga
+https://strmfree.st/embed/soccer/1-fc-union-berlin-vs-vfb-stuttgart1080p
+#EXTINF:-1 tvg-id="brentford-vs-fulham" group-title="Bóng đá" tvg-name="Brentford vs Fulham",Brentford vs Fulham — Premier League
+https://strmfree.st/embed/soccer/brentford-vs-fulham1080p
+#EXTINF:-1 tvg-id="newcastle-united-vs-ipswich-town" group-title="Bóng đá" tvg-name="Newcastle United vs Ipswich Town",Newcastle United vs Ipswich Town — Premier League
+https://strmfree.st/embed/soccer/newcastle-united-vs-ipswich-town1080p
+#EXTINF:-1 tvg-id="leeds-united-vs-liverpool" group-title="Bóng đá" tvg-name="Leeds United vs Liverpool",Leeds United vs Liverpool — Premier League
+https://strmfree.st/embed/soccer/leeds-united-vs-liverpool1080p
+#EXTINF:-1 tvg-id="derby-county-vs-blackburn-rovers" group-title="Bóng đá" tvg-name="Derby County vs Blackburn Rovers",Derby County vs Blackburn Rovers — EFL Championship
+https://strmfree.st/embed/soccer/derby-county-vs-blackburn-rovers1080p
+#EXTINF:-1 tvg-id="southampton-vs-cardiff-city" group-title="Bóng đá" tvg-name="Southampton vs Cardiff City",Southampton vs Cardiff City — EFL Championship
+https://strmfree.st/embed/soccer/southampton-vs-cardiff-city1080p
+#EXTINF:-1 tvg-id="swansea-city-vs-charlton-athletic" group-title="Bóng đá" tvg-name="Swansea City vs Charlton Athletic",Swansea City vs Charlton Athletic — EFL Championship
+https://strmfree.st/embed/soccer/swansea-city-vs-charlton-athletic1080p
+#EXTINF:-1 tvg-id="birmingham-city-vs-portsmouth" group-title="Bóng đá" tvg-name="Birmingham City vs Portsmouth",Birmingham City vs Portsmouth — EFL Championship
+https://strmfree.st/embed/soccer/birmingham-city-vs-portsmouth1080p
+#EXTINF:-1 tvg-id="burnley-vs-sheffield-united" group-title="Bóng đá" tvg-name="Burnley vs Sheffield United",Burnley vs Sheffield United — EFL Championship
+https://strmfree.st/embed/soccer/burnley-vs-sheffield-united1080p
+#EXTINF:-1 tvg-id="bristol-city-vs-west-ham-united" group-title="Bóng đá" tvg-name="Bristol City vs West Ham United",Bristol City vs West Ham United — EFL Championship
+https://strmfree.st/embed/soccer/bristol-city-vs-west-ham-united1080p
+#EXTINF:-1 tvg-id="millwall-vs-wolverhampton-wanderers" group-title="Bóng đá" tvg-name="Millwall vs Wolverhampton Wanderers",Millwall vs Wolverhampton Wanderers — EFL Championship
+https://strmfree.st/embed/soccer/millwall-vs-wolverhampton-wanderers1080p
+#EXTINF:-1 tvg-id="rayo-vallecano-vs-villarreal" group-title="Bóng đá" tvg-name="Rayo Vallecano vs Villarreal",Rayo Vallecano vs Villarreal — La Liga
+https://strmfree.st/embed/soccer/rayo-vallecano-vs-villarreal1080p
+#EXTINF:-1 tvg-id="paris-fc-vs-paris-saint-germain" group-title="Bóng đá" tvg-name="Paris FC vs Paris Saint-Germain",Paris FC vs Paris Saint-Germain — Ligue 1
+https://strmfree.st/embed/soccer/paris-fc-vs-paris-saint-germain1080p
+#EXTINF:-1 tvg-id="sassuolo-vs-lecce" group-title="Bóng đá" tvg-name="Sassuolo vs Lecce",Sassuolo vs Lecce — Serie A
+https://strmfree.st/embed/soccer/sassuolo-vs-lecce1080p
+#EXTINF:-1 tvg-id="chelsea-vs-manchester-city" group-title="Bóng đá" tvg-name="Chelsea vs Manchester City",Chelsea vs Manchester City — Premier League
+https://strmfree.st/embed/soccer/chelsea-vs-manchester-city1080p
+#EXTINF:-1 tvg-id="barcelona-vs-málaga" group-title="Bóng đá" tvg-name="Barcelona vs Málaga",Barcelona vs Málaga — La Liga
+https://strmfree.st/embed/soccer/barcelona-vs-m%C3%A1laga1080p
+#EXTINF:-1 tvg-id="eintracht-frankfurt-vs-borussia-mönchengladbach" group-title="Bóng đá" tvg-name="Eintracht Frankfurt vs Borussia Mönchengladbach",Eintracht Frankfurt vs Borussia Mönchengladbach — Bundesliga
+https://strmfree.st/embed/soccer/eintracht-frankfurt-vs-borussia-m%C3%B6nchengladbach1080p
+#EXTINF:-1 tvg-id="bologna-vs-como" group-title="Bóng đá" tvg-name="Bologna vs Como",Bologna vs Como — Serie A
+https://strmfree.st/embed/soccer/bologna-vs-como1080p
+#EXTINF:-1 tvg-id="strasbourg-vs-angers" group-title="Bóng đá" tvg-name="Strasbourg vs Angers",Strasbourg vs Angers — Ligue 1
+https://strmfree.st/embed/soccer/strasbourg-vs-angers1080p
+#EXTINF:-1 tvg-id="troyes-vs-brest" group-title="Bóng đá" tvg-name="Troyes vs Brest",Troyes vs Brest — Ligue 1
+https://strmfree.st/embed/soccer/troyes-vs-brest1080p
+#EXTINF:-1 tvg-id="le-mans-vs-le-havre-ac" group-title="Bóng đá" tvg-name="Le Mans vs Le Havre AC",Le Mans vs Le Havre AC — Ligue 1
+https://strmfree.st/embed/soccer/le-mans-vs-le-havre-ac1080p
+#EXTINF:-1 tvg-id="lens-vs-nice" group-title="Bóng đá" tvg-name="Lens vs Nice",Lens vs Nice — Ligue 1
+https://strmfree.st/embed/soccer/lens-vs-nice1080p
+#EXTINF:-1 tvg-id="racing-santander-vs-real-betis" group-title="Bóng đá" tvg-name="Racing Santander vs Real Betis",Racing Santander vs Real Betis — La Liga
+https://strmfree.st/embed/soccer/racing-santander-vs-real-betis1080p
