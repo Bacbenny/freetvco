@@ -1,19 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="st-louis-city-sc-vs-vancouver-whitecaps" group-title="Bóng đá" tvg-name="St. Louis CITY SC vs Vancouver Whitecaps",St. Louis CITY SC vs Vancouver Whitecaps — MLS
-https://strmfree.st/embed/soccer/st-louis-city-sc-vs-vancouver-whitecaps1080p
-#EXTINF:-1 tvg-id="as-roma-vs-lazio" group-title="Bóng đá" tvg-name="AS Roma vs Lazio",AS Roma vs Lazio — Serie A
-https://strmfree.st/embed/soccer/as-roma-vs-lazio1080p
-#EXTINF:-1 tvg-id="valencia-vs-atlético-madrid" group-title="Bóng đá" tvg-name="Valencia vs Atlético Madrid",Valencia vs Atlético Madrid — La Liga
-https://strmfree.st/embed/soccer/valencia-vs-atl%C3%A9tico-madrid1080p
-#EXTINF:-1 tvg-id="afc-bournemouth-vs-arsenal" group-title="Bóng đá" tvg-name="AFC Bournemouth vs Arsenal",AFC Bournemouth vs Arsenal — Premier League
-https://strmfree.st/embed/soccer/afc-bournemouth-vs-arsenal1080p
-#EXTINF:-1 tvg-id="everton-vs-brighton-hove-albion" group-title="Bóng đá" tvg-name="Everton vs Brighton & Hove Albion",Everton vs Brighton & Hove Albion — Premier League
-https://strmfree.st/embed/soccer/everton-vs-brighton-hove-albion1080p
-#EXTINF:-1 tvg-id="nottingham-forest-vs-sunderland" group-title="Bóng đá" tvg-name="Nottingham Forest vs Sunderland",Nottingham Forest vs Sunderland — Premier League
-https://strmfree.st/embed/soccer/nottingham-forest-vs-sunderland1080p
-#EXTINF:-1 tvg-id="torino-vs-internazionale" group-title="Bóng đá" tvg-name="Torino vs Internazionale",Torino vs Internazionale — Serie A
-https://strmfree.st/embed/soccer/torino-vs-internazionale1080p
-#EXTINF:-1 tvg-id="lille-vs-lorient" group-title="Bóng đá" tvg-name="Lille vs Lorient",Lille vs Lorient — Ligue 1
-https://strmfree.st/embed/soccer/lille-vs-lorient1080p
-#EXTINF:-1 tvg-id="norwich-city-vs-lincoln-city" group-title="Bóng đá" tvg-name="Norwich City vs Lincoln City",Norwich City vs Lincoln City — EFL Championship
-https://strmfree.st/embed/soccer/norwich-city-vs-lincoln-city1080p
+#EXTINF:-1 tvg-id="sc-freiburg-vs-mainz" group-title="Bóng đá" tvg-name="SC Freiburg vs Mainz",SC Freiburg vs Mainz — Bundesliga
+https://strmfree.st/embed/soccer/sc-freiburg-vs-mainz1080p
+#EXTINF:-1 tvg-id="athletic-club-vs-deportivo" group-title="Bóng đá" tvg-name="Athletic Club vs Deportivo",Athletic Club vs Deportivo — La Liga
+https://strmfree.st/embed/soccer/athletic-club-vs-deportivo1080p
+#EXTINF:-1 tvg-id="as-monaco-vs-stade-rennais" group-title="Bóng đá" tvg-name="AS Monaco vs Stade Rennais",AS Monaco vs Stade Rennais — Ligue 1
+https://strmfree.st/embed/soccer/as-monaco-vs-stade-rennais1080p
+#EXTINF:-1 tvg-id="aston-villa-vs-coventry-city" group-title="Bóng đá" tvg-name="Aston Villa vs Coventry City",Aston Villa vs Coventry City — Premier League
+https://strmfree.st/embed/soccer/aston-villa-vs-coventry-city1080p
+#EXTINF:-1 tvg-id="bayern-munich-vs-tsg-hoffenheim" group-title="Bóng đá" tvg-name="Bayern Munich vs TSG Hoffenheim",Bayern Munich vs TSG Hoffenheim — Bundesliga
+https://strmfree.st/embed/soccer/bayern-munich-vs-tsg-hoffenheim1080p
+#EXTINF:-1 tvg-id="fiorentina-vs-parma" group-title="Bóng đá" tvg-name="Fiorentina vs Parma",Fiorentina vs Parma — Serie A
+https://strmfree.st/embed/soccer/fiorentina-vs-parma1080p
+#EXTINF:-1 tvg-id="getafe-vs-real-sociedad" group-title="Bóng đá" tvg-name="Getafe vs Real Sociedad",Getafe vs Real Sociedad — La Liga
+https://strmfree.st/embed/soccer/getafe-vs-real-sociedad1080p
+#EXTINF:-1 tvg-id="bayer-leverkusen-vs-werder-bremen" group-title="Bóng đá" tvg-name="Bayer Leverkusen vs Werder Bremen",Bayer Leverkusen vs Werder Bremen — Bundesliga
+https://strmfree.st/embed/soccer/bayer-leverkusen-vs-werder-bremen1080p
+#EXTINF:-1 tvg-id="manchester-united-vs-crystal-palace" group-title="Bóng đá" tvg-name="Manchester United vs Crystal Palace",Manchester United vs Crystal Palace — Premier League
+https://strmfree.st/embed/soccer/manchester-united-vs-crystal-palace1080p
+#EXTINF:-1 tvg-id="ac-milan-vs-napoli" group-title="Bóng đá" tvg-name="AC Milan vs Napoli",AC Milan vs Napoli — Serie A
+https://strmfree.st/embed/soccer/ac-milan-vs-napoli1080p
+#EXTINF:-1 tvg-id="marseille-vs-lyon" group-title="Bóng đá" tvg-name="Marseille vs Lyon",Marseille vs Lyon — Ligue 1
+https://strmfree.st/embed/soccer/marseille-vs-lyon1080p
+#EXTINF:-1 tvg-id="osasuna-vs-real-madrid" group-title="Bóng đá" tvg-name="Osasuna vs Real Madrid",Osasuna vs Real Madrid — La Liga
+https://strmfree.st/embed/soccer/osasuna-vs-real-madrid1080p
