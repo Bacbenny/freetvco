@@ -1,13 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="como-vs-ac-milan" group-title="Bóng đá" tvg-name="Como vs AC Milan",Como vs AC Milan — Serie A
-https://strmfree.st/embed/soccer/como-vs-ac-milan1080p
-#EXTINF:-1 tvg-id="tottenham-hotspur-vs-liverpool" group-title="Bóng đá" tvg-name="Tottenham Hotspur vs Liverpool",Tottenham Hotspur vs Liverpool — Premier League
-https://strmfree.st/embed/soccer/tottenham-hotspur-vs-liverpool1080p
-#EXTINF:-1 tvg-id="villarreal-vs-osasuna" group-title="Bóng đá" tvg-name="Villarreal vs Osasuna",Villarreal vs Osasuna — La Liga
-https://strmfree.st/embed/soccer/villarreal-vs-osasuna1080p
-#EXTINF:-1 tvg-id="borussia-dortmund-vs-rb-leipzig" group-title="Bóng đá" tvg-name="Borussia Dortmund vs RB Leipzig",Borussia Dortmund vs RB Leipzig — Bundesliga
-https://strmfree.st/embed/soccer/borussia-dortmund-vs-rb-leipzig1080p
-#EXTINF:-1 tvg-id="juventus-vs-as-roma" group-title="Bóng đá" tvg-name="Juventus vs AS Roma",Juventus vs AS Roma — Serie A
-https://strmfree.st/embed/soccer/juventus-vs-as-roma1080p
-#EXTINF:-1 tvg-id="real-sociedad-vs-barcelona" group-title="Bóng đá" tvg-name="Real Sociedad vs Barcelona",Real Sociedad vs Barcelona — La Liga
-https://strmfree.st/embed/soccer/real-sociedad-vs-barcelona1080p
+#EXTINF:-1 tvg-id="bologna-vs-fiorentina" group-title="Bóng đá" tvg-name="Bologna vs Fiorentina",Bologna vs Fiorentina — Serie A
+https://strmfree.st/embed/soccer/bologna-vs-fiorentina1080p
