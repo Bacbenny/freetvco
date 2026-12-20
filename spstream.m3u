@@ -1,3 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="bologna-vs-fiorentina" group-title="Bóng đá" tvg-name="Bologna vs Fiorentina",Bologna vs Fiorentina — Serie A
 https://strmfree.st/embed/soccer/bologna-vs-fiorentina1080p
+#EXTINF:-1 tvg-id="málaga-vs-rayo-vallecano" group-title="Bóng đá" tvg-name="Málaga vs Rayo Vallecano",Málaga vs Rayo Vallecano — La Liga
+https://strmfree.st/embed/soccer/m%C3%A1laga-vs-rayo-vallecano1080p
+#EXTINF:-1 tvg-id="ipswich-town-vs-brighton-hove-albion" group-title="Bóng đá" tvg-name="Ipswich Town vs Brighton & Hove Albion",Ipswich Town vs Brighton & Hove Albion — Premier League
+https://strmfree.st/embed/soccer/ipswich-town-vs-brighton-hove-albion1080p
+#EXTINF:-1 tvg-id="everton-vs-nottingham-forest" group-title="Bóng đá" tvg-name="Everton vs Nottingham Forest",Everton vs Nottingham Forest — Premier League
+https://strmfree.st/embed/soccer/everton-vs-nottingham-forest1080p
+#EXTINF:-1 tvg-id="crystal-palace-vs-sunderland" group-title="Bóng đá" tvg-name="Crystal Palace vs Sunderland",Crystal Palace vs Sunderland — Premier League
+https://strmfree.st/embed/soccer/crystal-palace-vs-sunderland1080p
+#EXTINF:-1 tvg-id="cagliari-vs-torino" group-title="Bóng đá" tvg-name="Cagliari vs Torino",Cagliari vs Torino — Serie A
+https://strmfree.st/embed/soccer/cagliari-vs-torino1080p
+#EXTINF:-1 tvg-id="monza-vs-venezia" group-title="Bóng đá" tvg-name="Monza vs Venezia",Monza vs Venezia — Serie A
+https://strmfree.st/embed/soccer/monza-vs-venezia1080p
+#EXTINF:-1 tvg-id="vfb-stuttgart-vs-sc-freiburg" group-title="Bóng đá" tvg-name="VfB Stuttgart vs SC Freiburg",VfB Stuttgart vs SC Freiburg — Bundesliga
+https://strmfree.st/embed/soccer/vfb-stuttgart-vs-sc-freiburg1080p
