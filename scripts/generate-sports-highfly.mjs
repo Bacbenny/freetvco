@@ -2,7 +2,13 @@ import { writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const addonBaseUrl = "https://sports.highfly.dev";
+const manifestUrl = (process.env.HIGHFLY_MANIFEST ?? "").trim();
+if (!/^https:\/\/.+\/manifest\.json$/.test(manifestUrl)) {
+  throw new Error("Missing or invalid HIGHFLY_MANIFEST secret.");
+}
+const addonBaseUrl = manifestUrl.slice(0, -"/manifest.json".length);
+const privatePath = new URL(addonBaseUrl).pathname.slice(1);
+const redact = (url) => url.replace(addonBaseUrl, "<addon>");
 const catalogs = ["sports_live", "sports_today"];
 const outputPath = join(dirname(fileURLToPath(import.meta.url)), "..", "sports-highfly.m3u");
 const requestHeaders = {
@@ -21,7 +27,7 @@ async function fetchJson(url) {
 
     lastError = `${response.status} ${response.statusText}`;
     if (response.status !== 429 && response.status < 500) {
-      throw new Error(`${lastError}: ${url}`);
+      throw new Error(`${lastError}: ${redact(url)}`);
     }
 
     const retryAfter = Number(response.headers.get("retry-after"));
@@ -32,7 +38,7 @@ async function fetchJson(url) {
     await new Promise((resolve) => setTimeout(resolve, waitSeconds * 1000));
   }
 
-  throw new Error(`${lastError}: ${url}`);
+  throw new Error(`${lastError}: ${redact(url)}`);
 }
 
 function cleanAttribute(value) {
@@ -89,11 +95,15 @@ if (lines.length === 0) {
 
 const playlist = [
   "#EXTM3U",
-  `# Generated from ${addonBaseUrl}/manifest.json`,
+  "# Generated from Sports Streams",
   `# Generated at ${new Date().toISOString()}`,
   ...lines,
   "",
 ].join("\n");
+
+if (privatePath && playlist.includes(privatePath)) {
+  throw new Error("Playlist contains the private addon key; refusing to write it.");
+}
 
 await writeFile(outputPath, playlist, "utf8");
 console.log(`Wrote ${lines.length / 2} playable streams to ${outputPath}`);
