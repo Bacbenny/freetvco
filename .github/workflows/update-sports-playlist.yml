@@ -22,6 +22,8 @@ jobs:
           node-version: 20
 
       - name: Generate playlist
+        env:
+          HIGHFLY_MANIFEST: ${{ secrets.HIGHFLY_MANIFEST }}
         run: node scripts/generate-sports-highfly.mjs
 
       - name: Commit changed playlist
